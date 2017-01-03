@@ -1,0 +1,10 @@
+- [Extensible](https://github.com/drawnepicenter/toloko/wiki/New-APIs)
+- Configuration file in your home directory called `.toloko.noon`
+- Access configuration settings by passing commands, setting flags, or just editing the configuration file manually
+- Sensible command line defaults and aliases
+- XML parsing and building with [xml2js](https://github.com/Leonidas-from-XIV/node-xml2js)
+- [good-guy-http](https://github.com/Schibsted-Tech-Polska/good-guy-http) client with in-memory caching and other neat features. Under the hood is [request](https://github.com/request/request).
+- Save data to [CSON](https://github.com/bevry/cson), JSON, [noon](https://github.com/monsterkodi/noon), Plist, XML, and YAML
+- Translations and examples from [Glosbe](https://glosbe.com)
+- Translations from [Hablaa](http://hablaa.com)
+- Translations and language detection from [Yandex](https://www.yandex.com)
