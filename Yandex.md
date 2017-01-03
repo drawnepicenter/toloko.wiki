@@ -6,6 +6,6 @@ Toloko command: **yx**
 
 Yandex subcommands:
 
-**dt** - Detects the language being used
-**ls** - Lists the supported languages
-**tr** - Translates a word
+- **dt** - Detects the language being used
+- **ls** - Lists the supported languages
+- **tr** - Translates a word

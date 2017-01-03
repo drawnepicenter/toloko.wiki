@@ -14,5 +14,5 @@ Toloko command: **gl**
 
 Glosbe subcommands:
 
-**ex** - Provides translation examples containing a word
-**tr** - Translates a word
+- **ex** - Provides translation examples containing a word
+- **tr** - Translates a word

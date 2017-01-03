@@ -6,5 +6,5 @@ Toloko command: **ha**
 
 Hablaa subcommands:
 
-**ls** - Lists supported languages
-**tr** - Translates a word
+- **ls** - Lists supported languages
+- **tr** - Translates a word
