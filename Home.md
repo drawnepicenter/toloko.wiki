@@ -5,6 +5,13 @@ Toloko is a command line tool for translating words. It pretty prints the result
 
 ### Table of Contents
 
+-   [Project Status](https://github.com/drawnepicenter/toloko/blob/master/README.md#toloko)
+-   [Introduction](https://github.com/drawnepicenter/toloko/blob/master/README.md#introduction)
+-   [Installation](https://github.com/drawnepicenter/toloko/blob/master/README.md#installation)
+-   [Usage](https://github.com/drawnepicenter/toloko/blob/master/README.md#usage)
+-   [Resources](https://github.com/drawnepicenter/toloko/blob/master/README.md#resources)
+-   [Gratitude](https://github.com/drawnepicenter/toloko/blob/master/README.md#gratitude)
+-   [Extras](https://github.com/drawnepicenter/toloko/blob/master/README.md#extras)
 -   [Completion](#completion)
     -   [Bash instructions](#bash-instructions)
     -   [Zsh instructions](#zsh-instructions)
