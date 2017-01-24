@@ -7,6 +7,7 @@ Toloko is a command line tool for translating words. It pretty prints the result
 
 -   [Project Status](https://github.com/drawnepicenter/toloko/blob/master/README.md#toloko)
 -   [Introduction](https://github.com/drawnepicenter/toloko/blob/master/README.md#introduction)
+-   [Platform](https://github.com/drawnepicenter/toloko/blob/master/README.md#platform)
 -   [Installation](https://github.com/drawnepicenter/toloko/blob/master/README.md#installation)
 -   [Usage](https://github.com/drawnepicenter/toloko/blob/master/README.md#usage)
 -   [Resources](https://github.com/drawnepicenter/toloko/blob/master/README.md#resources)
