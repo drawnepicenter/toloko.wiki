@@ -9,6 +9,8 @@ Toloko is a command line tool for translating words. It pretty prints the result
 -   [Introduction](https://github.com/drawnepicenter/toloko/blob/master/README.md#introduction)
 -   [Platform](https://github.com/drawnepicenter/toloko/blob/master/README.md#platform)
 -   [Installation](https://github.com/drawnepicenter/toloko/blob/master/README.md#installation)
+    -   [Linux installation](https://github.com/drawnepicenter/toloko/blob/master/README.md#linux-installation)
+    -   [Windows installation](https://github.com/drawnepicenter/toloko/blob/master/README.md#windows-installation) 
 -   [Usage](https://github.com/drawnepicenter/toloko/blob/master/README.md#usage)
 -   [Resources](https://github.com/drawnepicenter/toloko/blob/master/README.md#resources)
 -   [Gratitude](https://github.com/drawnepicenter/toloko/blob/master/README.md#gratitude)
