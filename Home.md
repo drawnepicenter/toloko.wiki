@@ -10,7 +10,7 @@ Toloko is a command line tool for translating words. It pretty prints the result
 -   [Platform](https://github.com/drawnepicenter/toloko/blob/master/README.md#platform)
 -   [Installation](https://github.com/drawnepicenter/toloko/blob/master/README.md#installation)
     -   [Linux installation](https://github.com/drawnepicenter/toloko/blob/master/README.md#linux-installation)
-    -   [Windows installation](https://github.com/drawnepicenter/toloko/blob/master/README.md#windows-installation) 
+    -   [Windows installation](https://github.com/drawnepicenter/toloko/blob/master/README.md#windows-installation)
 -   [Usage](https://github.com/drawnepicenter/toloko/blob/master/README.md#usage)
 -   [Resources](https://github.com/drawnepicenter/toloko/blob/master/README.md#resources)
 -   [Gratitude](https://github.com/drawnepicenter/toloko/blob/master/README.md#gratitude)
@@ -50,7 +50,7 @@ Now run `toloko comp >> ~/.zshrc` and `source ~/.zshrc`.
 
 ### Configuration
 
-Toloko can get and set values in the configuration file once it's been initialized. Toloko uses the [dotty](https://github.com/deoxxa/dotty) library to allow dot notation for nested values. See the [FAQ](#frequently-or-never-asked-questions) for why I chose [noon](https://github.com/monsterkodi/noon) for the configuration file format.
+Toloko can get and set values in the configuration file once it's been initialized. Toloko uses the [dot-prop](https://github.com/sindresorhus/dot-prop) library to allow dot notation for nested values. See the [FAQ](#frequently-or-never-asked-questions) for why I chose [noon](https://github.com/monsterkodi/noon) for the configuration file format.
 
 Toloko command: config
 
@@ -82,8 +82,7 @@ Refer to the [noon](https://github.com/monsterkodi/noon) syntax guide. When edit
 
 ### Engine
 
--   [chalk](https://github.com/chalk/chalk), [ora](https://github.com/sindresorhus/ora), and [yargonaut](https://github.com/nexdrew/yargonaut) are used to style the terminal output.
--   [moment](https://github.com/moment/moment) manipulates timestamps for rate limiting.
+-   [chalk](https://github.com/chalk/chalk) and [yargonaut](https://github.com/nexdrew/yargonaut) are used to style the terminal output.
 -   [good-guy-http](https://github.com/Schibsted-Tech-Polska/good-guy-http) gets and caches HTTP requests.
 -   [yargs](https://github.com/yargs/yargs) is used for creating the CLI.
 -   [xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) is used for XML format, and [noon](https://github.com/monsterkodi/noon) is used for all other formats.
